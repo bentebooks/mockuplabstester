@@ -1,0 +1,7 @@
+{
+  "name": "MockupLab",
+  "description": "A professional AI-powered commercial product mockup engine for creating high-end studio-quality product images from simple photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
